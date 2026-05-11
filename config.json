@@ -1,0 +1,8 @@
+{
+    "bot_name": "your_reddit_username",
+    "password": "your_password",
+    "client_id": "your_client_id",
+    "client_secret": "your_client_secret",
+    "subreddits": ["your_subreddit"],
+    "welcome_message": "Welcome to r/{subreddit}, u/{username}! We're glad to have you here.\n\nPlease take a moment to read our [community rules]({rules_link}) before posting.\n\nIf you have any questions, feel free to reach out to the moderators. Enjoy your stay!"
+}
